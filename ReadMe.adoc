@@ -39,6 +39,9 @@ Charms are distributed with GiveAllCharms and taken away with RemoveAllCharms.
 - Painter Spirit -> Color Splashes appear on breakable & non-permanent floors eg.: trapdoors in queens gardens.
 - TickerManager -> Not yet implemented
 - Randomizer Integration -> item placements don't get created anymore?
+- When creating a game file, leaving it and creating a new game file, previously collected locations don't appear. +
+Solution: Quit the game before creating another game file. +
+Code Solutions: Tried moving the Coordinate Location outside the Init and into StartNewGame, but then the second Gamefile creation did not work.
 
 === Found an Issue or have Suggestions?
 Please open a GitHub issue or fork the repo and make a Pull-Request. Thank you!
