@@ -1,8 +1,8 @@
 = DistantGreens.charms
 
 == What is this?
-This is a Hollow Knight Mod adding charms to the game. +
-The charms are planned to be used in further Mods down the line.
+This is a Hollow Knight Mod aiming to add new content to the game. +
+For players just looking to add this mods custom charms, please refer to it's https://github.com/Simsblock/HollowKnight.DistantGreens.Charms[own repo]!
 
 For more specific information about the mod, please take a look into SPOILERS.adoc.
 
@@ -11,6 +11,7 @@ The Mod needs following to function:
 
 - https://github.com/SFGrenade/SFCore[SFCore]
 - https://github.com/homothetyhk/HollowKnight.ItemChanger[ItemChanger]
+- https://github.com/PrashantMohta/Satchel[Satchel]
 
 == Integrations
 The Mod has Integrations with:
